@@ -24,14 +24,16 @@ Each week ends with something I can show.
 
 ### Week 1 — Arrays and hashing
 - [x] LeetCode 1, 217, 242, 49, 347
-- [ ] LeetCode 238, 36, 128
-- [ ] JavaScript: intro, core syntax, common patterns (done), async (in progress)
+- [x] LeetCode 238, 36, 128
+- [x] JavaScript: intro, core syntax, common patterns, async
 - [x] Komorebi: vocabulary database schema design
 
 ### Week 2 — Two pointers, sliding window, testing
-- [ ] LeetCode 125, 167, 15, 11, 121, 3
-- [ ] SQL 1757, 584, 595, 175, 181, 183
-- [ ] pytest (assert, fixtures)
+- [x] LeetCode 125, 167, 15, 3
+- [ ] LeetCode 11, 121
+- [x] SQL 1757, 584, 595, 175
+- [ ] SQL 181, 183
+- [x] pytest (assert, fixtures)
 
 ### Week 3 — Stack and binary search
 - [ ] LeetCode 20, 155, 704 · SQL 182, 596

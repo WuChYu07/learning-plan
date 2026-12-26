@@ -24,14 +24,16 @@
 
 ### 第 1 週：陣列與雜湊表
 - [x] LeetCode 1、217、242、49、347
-- [ ] LeetCode 238、36、128
-- [ ] JavaScript：入門、核心語法、常用寫法（完成）、非同步（進行中）
+- [x] LeetCode 238、36、128
+- [x] JavaScript：入門、核心語法、常用寫法、非同步
 - [x] Komorebi：單字資料表設計
 
 ### 第 2 週：雙指標、滑動視窗、測試
-- [ ] LeetCode 125、167、15、11、121、3
-- [ ] SQL 1757、584、595、175、181、183
-- [ ] pytest（assert、fixture）
+- [x] LeetCode 125、167、15、3
+- [ ] LeetCode 11、121
+- [x] SQL 1757、584、595、175
+- [ ] SQL 181、183
+- [x] pytest（assert、fixture）
 
 ### 第 3 週：堆疊與二分搜尋
 - [ ] LeetCode 20、155、704 · SQL 182、596
